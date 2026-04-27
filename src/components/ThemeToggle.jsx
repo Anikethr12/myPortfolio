@@ -35,7 +35,7 @@ export const ThemeToggle = () => {
       className={cn(
         "fixed top-6 right-6 z-50 w-14 h-14 rounded-full transition-all duration-500",
         "bg-gradient-to-br from-primary/20 via-primary/10 to-transparent",
-        "border-2 border-primary/30 backdrop-blur-xl",
+        "border-2 border-primary/30",
         "hover:scale-110 hover:border-primary/50 hover:shadow-lg hover:shadow-primary/25",
         "active:scale-95 group overflow-hidden",
         "focus:outline-none focus:ring-2 focus:ring-primary/50"

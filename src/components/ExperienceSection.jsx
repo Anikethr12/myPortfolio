@@ -1,49 +1,53 @@
+import { memo } from "react";
 import { Briefcase, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 
 const experiences = [
   {
     id: 1,
-    title: "Software Engineering Intern",
-    company: "AI Talent Force",
-    location: "Japan (Remote)",
-    duration: "Oct 2025 - Dec 2025",
+    title: "Malware Analyst Intern",
+    company: "IIITDM Jabalpur",
+    location: "Jabalpur, M.P.",
+    duration: "Aug 2024 – Dec 2024",
     type: "Internship",
     description:
-      "Worked on ATF CyberX, an AI-powered cybersecurity platform focused on email phishing detection and enterprise security automation with production-ready deployment.",
+      "Developed automated malware detection scripts and conducted systematic vulnerability assessments on internal systems.",
     achievements: [
-      "Built hybrid phishing detection pipeline (heuristics + embeddings + LLM) achieving 89% F1 score",
-      "Developed production-grade Chrome Extension (Manifest V3) with Gmail integration and real-time threat analysis",
-      "Implemented cost-aware LLM routing system reducing inference usage by 60% without accuracy loss",
+      "Developed automated malware detection scripts, reducing incident response time by 40% and enabling faster threat containment",
+      "Conducted systematic vulnerability assessments on internal systems; produced detailed remediation reports with chain-of-custody documentation",
+      "Analyzed network traffic using Wireshark and Suricata to detect Advanced Persistent Threats (APTs) and Indicators of Compromise (IOCs)",
+      "Triaged security alerts – suspicious logins, privilege escalation, lateral movement – and synthesized threat intelligence into actionable briefings",
     ],
-    technologies: ["Python", "FastAPI", "Gemini LLM", "Chrome Extension"],
-    accent: "from-blue-500 to-cyan-500",
-    dotColor: "bg-blue-500",
-    dotGlow: "shadow-[0_0_10px_rgba(59,130,246,0.5)]",
+    technologies: ["Python", "Wireshark", "Suricata", "Malware Analysis"],
+    accent: "from-cyan-500 to-blue-500",
+    dotColor: "bg-cyan-500",
+    dotGlow: "shadow-[0_0_10px_rgba(34,211,238,0.5)]",
   },
   {
     id: 2,
-    title: "Backend Developer Intern",
-    company: "BlueStack",
+    title: "Independent Security Researcher (Bug Bounty)",
+    company: "Top 10 Intigriti & Top 100 Bugcrowd",
     location: "Remote",
-    duration: "May 2025 - Jul 2025",
-    type: "Internship",
+    duration: "Jan 2022 – Present",
+    type: "Security Research",
     description:
-      "Focused on backend development and API optimization with modern technologies.",
+      "Specializing in web and API security with a focus on Broken Access Control and GraphQL vulnerabilities.",
     achievements: [
-      "Developed REST and GraphQL APIs with 45% improved geospatial query response times",
-      "Built modular microservices using Node.js and PostgreSQL with fault-tolerant design",
+      "Identified and responsibly disclosed 10+ critical/high-severity vulnerabilities (IDOR, Broken Access Control, SQLi, XSS, SSRF) following coordinated disclosure protocols",
+      "Specialized in API and GraphQL security assessments, uncovering access control and business logic flaws in SaaS platforms affecting large user bases",
+      "Built automated reconnaissance and assessment pipelines to systematically discover and document security gaps across 50+ organizations",
+      "Evaluated authentication and authorization mechanisms for privilege escalation risks and multi-tenant data isolation failures",
     ],
-    technologies: ["Node.js", "GraphQL", "PostgreSQL", "Microservices"],
-    accent: "from-emerald-500 to-green-500",
-    dotColor: "bg-emerald-500",
-    dotGlow: "shadow-[0_0_10px_rgba(16,185,129,0.5)]",
+    technologies: ["Burp Suite", "GraphQL", "Python", "Automation"],
+    accent: "from-blue-500 to-indigo-500",
+    dotColor: "bg-blue-500",
+    dotGlow: "shadow-[0_0_10px_rgba(59,130,246,0.5)]",
   },
 ];
 
-export const ExperienceSection = () => {
+export const ExperienceSection = memo(() => {
   return (
-    <section id="experience" className="relative w-full">
+    <section id="experience" className="organized-section relative w-full mt-24">
       <div className="w-full max-w-4xl px-4 sm:px-6">
         {/* Section Header */}
         <motion.div
@@ -52,17 +56,17 @@ export const ExperienceSection = () => {
           viewport={{ once: true }}
           className="mb-12"
         >
-          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-3">
-            Work{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">
-              Experience
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-3 font-mono tracking-tighter">
+            Deployment{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
+              History
             </span>
           </h2>
           <p className="text-zinc-400 text-sm leading-relaxed max-w-2xl">
             Professional experience building production-grade systems and
-            AI-powered platforms.
+            offensive security research platforms.
           </p>
-          <div className="mt-4 h-px bg-gradient-to-r from-blue-500/50 via-cyan-500/30 to-transparent" />
+          <div className="mt-4 h-px bg-gradient-to-r from-cyan-500/50 via-blue-500/30 to-transparent" />
         </motion.div>
 
         {/* Experience Timeline */}
@@ -138,4 +142,4 @@ export const ExperienceSection = () => {
       </div>
     </section>
   );
-};
+});

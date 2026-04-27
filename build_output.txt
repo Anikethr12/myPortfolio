@@ -1,0 +1,29 @@
+
+> beautiful-portfolio@0.0.0 build
+> vite build
+
+vite v5.4.18 building for production...
+transforming...
+✓ 2071 modules transformed.
+x Build failed in 753ms
+error during build:
+src/components/SkillsSection.jsx (42:2): "SiPowershell" is not exported by "node_modules/react-icons/si/index.mjs", imported by "src/components/SkillsSection.jsx".
+file: /Users/aniketbhatti/Desktop/myportfolio/src/components/SkillsSection.jsx:42:2
+
+40:   SiPython,
+41:   SiFastapi,
+42:   SiPowershell,
+      ^
+43:   SiWireshark,
+44:   SiPostman,
+
+    at getRollupError (file:///Users/aniketbhatti/Desktop/myportfolio/node_modules/rollup/dist/es/shared/parseAst.js:397:41)
+    at error (file:///Users/aniketbhatti/Desktop/myportfolio/node_modules/rollup/dist/es/shared/parseAst.js:393:42)
+    at Module.error (file:///Users/aniketbhatti/Desktop/myportfolio/node_modules/rollup/dist/es/shared/node-entry.js:16750:16)
+    at Module.traceVariable (file:///Users/aniketbhatti/Desktop/myportfolio/node_modules/rollup/dist/es/shared/node-entry.js:17199:29)
+    at ModuleScope.findVariable (file:///Users/aniketbhatti/Desktop/myportfolio/node_modules/rollup/dist/es/shared/node-entry.js:14855:39)
+    at Identifier.bind (file:///Users/aniketbhatti/Desktop/myportfolio/node_modules/rollup/dist/es/shared/node-entry.js:5357:40)
+    at Property.bind (file:///Users/aniketbhatti/Desktop/myportfolio/node_modules/rollup/dist/es/shared/node-entry.js:2784:23)
+    at ObjectExpression.bind (file:///Users/aniketbhatti/Desktop/myportfolio/node_modules/rollup/dist/es/shared/node-entry.js:2780:28)
+    at VariableDeclarator.bind (file:///Users/aniketbhatti/Desktop/myportfolio/node_modules/rollup/dist/es/shared/node-entry.js:2784:23)
+    at VariableDeclaration.bind (file:///Users/aniketbhatti/Desktop/myportfolio/node_modules/rollup/dist/es/shared/node-entry.js:2780:28)

@@ -4,60 +4,47 @@ import { motion } from "framer-motion";
 const projects = [
   {
     id: 1,
-    title: "ATF 天気アシスタント",
+    title: "NovaInject",
     description:
-      "AI weather companion blending forecasts, fashion, and travel advice. Bilingual (JP/EN) with voice recognition and AI-powered generation.",
-    tags: ["React", "TypeScript", "Node.js", "Gemini AI"],
-    demoUrl: "https://my-aitf.vercel.app/",
-    githubUrl: "https://github.com/AkprasadoP/atf-weather-assistant",
+      "Automated SQL injection assessment tool for systematic vulnerability discovery and structured evidence collection for security reporting. Designed for high-speed exploitation and deep payload analysis.",
+    tags: ["Python", "SQLi", "Exploitation", "Automation"],
+    githubUrl: "https://github.com/Anikethr12/novainject",
     featured: true,
-    accent: "from-blue-500 to-cyan-500",
-  },
-  {
-    id: 3,
-    title: "CyberX — AI Cybersecurity",
-    description:
-      "AI-assisted platform protecting against phishing emails and deepfake voice attacks with hybrid detection pipeline and Chrome extension.",
-    tags: ["Python", "FastAPI", "React", "Gemini LLM"],
-    demoUrl: "https://cyberx-atf.duckdns.org/",
-    githubUrl: "https://github.com/AkprasadoP/atf-cyberx",
-    featured: true,
-    accent: "from-red-500 to-orange-500",
-  },
-  {
-    id: 4,
-    title: "University Website – IIITDMJ",
-    description:
-      "Full-stack academic system managing workflows built over a scalable architecture with efficient caching layers.",
-    tags: ["React", "Node.js", "PostgreSQL", "Redis"],
-    demoUrl: "http://13.201.19.145:5000/",
-    githubUrl: "https://github.com/AkprasadoP/IIITDMJ-Website-V2.1",
-    accent: "from-green-500 to-emerald-500",
+    accent: "from-cyan-500 to-blue-500",
   },
   {
     id: 2,
-    title: "GenRAG - Document Intelligence",
+    title: "AeroScan",
     description:
-      "RAG implementation from scratch — semantic search through 1,400+ text chunks, PDF parsing, with sub-millisecond search speeds.",
-    tags: ["Python", "Sentence-BERT", "Gemini API", "RAG"],
-    githubUrl: "https://github.com/AkprasadoP/GenRAG",
-    accent: "from-purple-500 to-violet-500",
+      "Reconnaissance and asset enumeration engine that maps digital attack surfaces across large infrastructures to support investigative security audits and vulnerability research.",
+    tags: ["Go", "Recon", "Asset Enumeration", "Cloud"],
+    githubUrl: "https://github.com/Anikethr12/aeroscan",
+    featured: true,
+    accent: "from-blue-500 to-indigo-500",
   },
   {
-    id: 6,
-    title: "ALPHAIO – Real-Time Social",
+    id: 3,
+    title: "StrikeForce XSS",
     description:
-      "Full-featured social platform with real-time chat, post interactions, authentication, and responsive UI.",
-    tags: ["MongoDB", "Express", "React", "Socket.io"],
-    demoUrl: "https://alphaio.onrender.com/",
-    githubUrl: "https://github.com/AkprasadoP/alphaio",
-    accent: "from-amber-500 to-yellow-500",
+      "Automated XSS discovery framework with payload orchestration and DOM-based detection designed for responsible vulnerability disclosure and large-scale web audits.",
+    tags: ["Python", "XSS", "DOM Analysis", "Security"],
+    githubUrl: "https://github.com/Anikethr12/strikeforce-xss",
+    accent: "from-cyan-400 to-blue-400",
+  },
+  {
+    id: 4,
+    title: "Vanguard Assist",
+    description:
+      "AI-powered security co-pilot for real-time vulnerability analysis, remediation guidance, and automated security reporting to streamline the triage process.",
+    tags: ["AI", "Security Co-pilot", "Remediation", "Python"],
+    githubUrl: "https://github.com/Anikethr12/vanguardassist",
+    accent: "from-blue-600 to-cyan-600",
   },
 ];
 
 export const ProjectsSection = () => {
   return (
-    <section id="projects" className="relative w-full">
+    <section id="projects" className="organized-section relative w-full mt-24">
       <div className="w-full max-w-4xl px-4 sm:px-6">
         {/* Section Header */}
         <motion.div
@@ -68,15 +55,14 @@ export const ProjectsSection = () => {
         >
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-3">
             Featured{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
               Projects
             </span>
           </h2>
           <p className="text-zinc-400 text-sm leading-relaxed max-w-2xl">
-            Selected work showcasing applied solutions in AI, full-stack
-            architecture, and security.
+            Selected offensive security tools and research projects engineered for precision and scale.
           </p>
-          <div className="mt-4 h-px bg-gradient-to-r from-purple-500/50 via-pink-500/30 to-transparent" />
+          <div className="mt-4 h-px bg-gradient-to-r from-cyan-500/50 via-blue-500/30 to-transparent" />
         </motion.div>
 
         {/* Projects Grid */}
@@ -167,7 +153,7 @@ export const ProjectsSection = () => {
           className="mt-12 text-center"
         >
           <a
-            href="https://github.com/AkprasadoP"
+            href="https://github.com/Anikethr12"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/10 text-zinc-300 font-medium hover:bg-white/5 hover:text-white transition-all group"

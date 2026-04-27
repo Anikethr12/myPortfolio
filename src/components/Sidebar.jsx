@@ -62,7 +62,7 @@ export const Sidebar = () => {
       {/* Mobile Toggle Button */}
       <button
         onClick={() => setIsMenuOpen((prev) => !prev)}
-        className="fixed top-4 left-4 z-50 p-2 rounded-lg bg-white/5 border border-white/10 text-white/70 hover:text-white hover:bg-white/10 transition-all md:hidden backdrop-blur-md"
+        className="fixed top-4 left-4 z-50 p-2 rounded-lg bg-[#09090b] border border-white/10 text-white/70 hover:text-white hover:bg-white/10 transition-all md:hidden"
       >
         {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
       </button>
@@ -70,7 +70,7 @@ export const Sidebar = () => {
       {/* Sidebar Container */}
       <aside
         className={cn(
-          "fixed md:static inset-y-0 left-0 z-40 w-72 bg-[#09090b]/95 backdrop-blur-xl border-r border-white/5 flex flex-col transition-transform duration-300 ease-in-out md:translate-x-0",
+          "fixed md:static inset-y-0 left-0 z-40 w-72 bg-[#09090b] border-r border-white/5 flex flex-col transition-transform duration-300 ease-in-out md:translate-x-0",
           isMenuOpen ? "translate-x-0" : "-translate-x-full"
         )}
       >
@@ -81,8 +81,8 @@ export const Sidebar = () => {
             <div className="relative flex-shrink-0">
               <div className="w-11 h-11 rounded-full overflow-hidden border border-white/10 shadow-lg">
                 <img
-                  src="/projects/profile.jpeg"
-                  alt="Ashish Prasad"
+                  src="/projects/profile.jpeg?v=2"
+                  alt="Aniket Bhatti"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -90,10 +90,10 @@ export const Sidebar = () => {
             </div>
             <div>
               <h2 className="text-sm font-semibold tracking-wide text-zinc-200">
-                Ashish Prasad
+                Aniket Bhatti
               </h2>
               <div className="text-xs text-zinc-500 mt-0.5">
-                Full-Stack Developer
+                Security Researcher
               </div>
             </div>
           </div>
@@ -121,7 +121,7 @@ export const Sidebar = () => {
                   )}
                 >
                   {isActive && (
-                    <div className="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-1/2 bg-gradient-to-b from-blue-400 to-purple-400 rounded-r-md" />
+                    <div className="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-1/2 bg-gradient-to-b from-cyan-400 to-blue-500 rounded-r-md" />
                   )}
                   <Icon
                     className={cn(
@@ -143,7 +143,7 @@ export const Sidebar = () => {
           <div className="flex items-center justify-between px-3 py-2">
             <div className="flex gap-3">
               <a
-                href="https://github.com/AkprasadoP"
+                href="https://github.com/Anikethr12"
                 target="_blank"
                 rel="noreferrer"
                 className="text-zinc-600 hover:text-zinc-300 transition-colors"
@@ -151,7 +151,7 @@ export const Sidebar = () => {
                 <FaGithub size={16} />
               </a>
               <a
-                href="https://www.linkedin.com/in/akprasad14/"
+                href="https://www.linkedin.com/in/aniketbhatti/"
                 target="_blank"
                 rel="noreferrer"
                 className="text-zinc-600 hover:text-zinc-300 transition-colors"
@@ -169,7 +169,7 @@ export const Sidebar = () => {
       {/* Mobile Backdrop */}
       {isMenuOpen && (
         <div
-          className="fixed inset-0 bg-black/50 backdrop-blur-sm z-30 md:hidden transition-opacity"
+          className="fixed inset-0 bg-black/80 z-30 md:hidden transition-opacity"
           onClick={() => setIsMenuOpen(false)}
         />
       )}
